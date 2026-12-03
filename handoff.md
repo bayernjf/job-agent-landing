@@ -14,6 +14,16 @@
 | JAL-02 | OG 视觉与 hub 产品卡统一 | open | p3 | self | MVP 后统一 OG 图视觉风格 | `handoff.md` 下一步 3 | 2026-09-11 |
 <!-- /tier:todos -->
 
+## 文档地图
+
+- 文档入口：`docs/README.md`。
+- 待办入口：本文件 `## 待办登记（标准）`。
+
+## 归档惯例
+
+- 最近 5 条变更保留在本文件；更早记录滚入 `docs/handoff-archive-YYYY-MM-DD.md`。
+- 归档文件冻结只读，不再追加新决策。
+
 ## 项目概况
 JobAgent 落地页：以 GitHub 为桥梁的智能招聘平台（把仓库分析成可信、可解释、可复核的能力画像，服务企业与求职者）。
 Astro 7 静态站点（`output: 'static'`），中英双语 i18n（defaultLocale=`en`，英文在根路径，中文在 `/zh/`），无 React island；
