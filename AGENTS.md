@@ -47,3 +47,9 @@ npm run preview   # 预览 dist
 - 不要提交 `.env` 或任何密钥。
 - 不要跳过 `git pull --rebase` 直接 push。
 - Commit message 一律用英文（Conventional Commits，见 `git-commit-message.md`）。
+
+## 全局文档与 Git 规范
+
+- Git 分支、提交、PR：遵循 [`bayjf/docs/GIT-CONVENTION.md`](../bayjf/docs/GIT-CONVENTION.md)。
+- 文档目录、命名、handoff 与归档：遵循 [`bayjf/docs/DOC-CONVENTION.md`](../bayjf/docs/DOC-CONVENTION.md)。
+- 本仓文档入口：[`docs/README.md`](docs/README.md)。
