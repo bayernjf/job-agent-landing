@@ -46,7 +46,7 @@ npm run preview   # 预览 dist
 - 不要把已迁移到 Tailwind utility 的组件改回自定义 CSS 类——保持 utility 优先的一致性。
 - 不要提交 `.env` 或任何密钥。
 - 不要跳过 `git pull --rebase` 直接 push。
-- Commit message 一律用英文（Conventional Commits，见 `git-commit-message.md`）。
+- Commit message 一律用英文（Conventional Commits，见 `../bayjf/docs/GIT-CONVENTION.md`）。
 
 ## 全局文档与 Git 规范
 
